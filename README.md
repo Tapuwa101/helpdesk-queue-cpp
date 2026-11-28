@@ -118,11 +118,11 @@ g++ -std=c++17 tests/test_queue.cpp -o test_queue
 
 ## Milestone 3 – Undo and File Handling
 
-To be completed in the next milestone.
+
 
 ## Milestone 4 – Simulation
 
-To be completed in the next milestone.
+
 
 ## Project Progress
 
