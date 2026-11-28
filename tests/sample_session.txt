@@ -1,0 +1,31 @@
+Help Desk Ticket System
+
+add | serve | print | search id | search name | cancel | exit
+> Student name: Category: Minutes needed: Ticket added.
+
+add | serve | print | search id | search name | cancel | exit
+> Student name: Category: Minutes needed: Ticket added.
+
+add | serve | print | search id | search name | cancel | exit
+> 1. #1 | Alex | WiFi | 10 min
+2. #2 | Sam | Printer | 15 min
+Total waiting minutes: 25
+
+add | serve | print | search id | search name | cancel | exit
+> Ticket ID: Position: 2, estimated wait: 10 min
+
+add | serve | print | search id | search name | cancel | exit
+> Student name: #1 | Position: 1, estimated wait: 0 min
+
+add | serve | print | search id | search name | cancel | exit
+> Ticket ID: Ticket cancelled.
+
+add | serve | print | search id | search name | cancel | exit
+> Served #1 (Alex)
+
+add | serve | print | search id | search name | cancel | exit
+> Queue is empty.
+Total waiting minutes: 0
+
+add | serve | print | search id | search name | cancel | exit
+> 
