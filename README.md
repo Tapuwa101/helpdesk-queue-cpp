@@ -175,5 +175,5 @@ The program displays the average and longest waiting times for both staffing sce
 
 - [x] M1 – Data structures
 - [x] M2 – Commands
-- [ ] M3 – Undo and file handling
-- [ ] M4 – Simulation and final documentation
+- [x] M3 – Undo and file handling
+- [x] M4 – Simulation and final documentation
