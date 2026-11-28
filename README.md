@@ -117,11 +117,58 @@ g++ -std=c++17 tests/test_queue.cpp -o test_queue
 ```
 
 ## Milestone 3 – Undo and File Handling
+## M3 - Undo and File Management
 
+For Milestone 3, I implemented the undo, load, and save functions in the HelpDesk class.
 
+### Undo
+The undo function uses the ActionStack to reverse the most recent action using the Last-In, First-Out (LIFO) principle.
 
-## Milestone 4 – Simulation
+- Undo add: Removes the previously added ticket.
+- Undo serve: Returns the served ticket to the front of the queue.
+- Undo cancel: Restores the cancelled ticket to its original position.
 
+### Load and Save
+The load function reads ticket information from a CSV file and adds the tickets to the queue. The save function writes the remaining tickets to a CSV file while preserving their current order.
+
+Each CSV record contains the ticket ID, student name, category, and estimated service time in minutes.
+
+## M4 - Help Desk Simulation
+
+For Milestone 4, I implemented a simulation to compare waiting times when the help desk operates with one agent versus two agents.
+
+The simulation uses five sample tickets from the tickets.csv file. Tickets are processed in First-In, First-Out (FIFO) order and assigned to the next available agent.
+
+For this simulation, all tickets are assumed to be waiting at the beginning of the day.
+
+### Simulation Results
+
+| Number of Agents | Average Wait (min) | Longest Wait (min) |
+|------------------|--------------------|--------------------|
+| 1                | 17.6               | 38                 |
+| 2                | 6.6                | 18                 |
+
+### Analysis
+
+The results show that adding a second agent significantly reduces student waiting times. The average waiting time decreased by 62.5%, while the longest waiting time decreased from 38 minutes to 18 minutes. This demonstrates how additional staffing can improve the efficiency of a university help desk.
+
+### Running the Simulation
+
+From the root directory of the repository, compile and run the program:
+
+```bash
+clang++ -std=c++14 src/main.cpp -o helpdesk
+./helpdesk
+```
+
+Enter the following commands when prompted:
+
+```text
+simulate
+data/tickets.csv
+```
+
+The program displays the average and longest waiting times for both staffing scenarios.
 
 
 ## Project Progress
